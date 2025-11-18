@@ -1,0 +1,8 @@
+Flask
+Werkzeug
+requests
+prometheus-client
+pandas>=2.2.3
+matplotlib
+scikit-learn
+numpy
